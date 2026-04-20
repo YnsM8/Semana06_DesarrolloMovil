@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "338849999297",
+    "project_id": "mi-app-gestion-06",
+    "storage_bucket": "mi-app-gestion-06.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:338849999297:android:372dac23f016d62aa62740",
+        "android_client_info": {
+          "package_name": "com.example.paitanmontes06"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1PHzvrBz_bB75qMrI4yq6bbKfmevqW7s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
